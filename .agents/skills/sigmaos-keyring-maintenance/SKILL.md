@@ -1,6 +1,6 @@
 ---
 name: sigmaos-keyring-maintenance
-description: Maintain SigmaOS-keyring (system): Maintain SigmaOS-keyring implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-keyring (system): Maintain SigmaOS-keyring implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-keyring Maintenance & Parity Skill
