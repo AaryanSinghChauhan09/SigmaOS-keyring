@@ -1,6 +1,6 @@
 # SigmaOS-keyring Component Wiki
 
-SigmaOS SigmaOS-keyring component
+Credential/keyring component for SigmaOS (security & identity domain)
 
 ## Overview
 
