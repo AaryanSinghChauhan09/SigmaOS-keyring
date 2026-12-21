@@ -3,3 +3,7 @@ name="SigmaOS-keyring"
 description = "Credential/keyring component for SigmaOS (security & identity domain)"
 tier=1
 language="rust"
+
+[maturity]
+status = "Scaffold"
+test_evidence = "cargo test"
