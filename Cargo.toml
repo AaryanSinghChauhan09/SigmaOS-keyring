@@ -3,7 +3,7 @@ name="sigmaos-keyring"
 version="0.1.0"
 edition="2021"
 license="GPL-3.0-or-later"
-description="SigmaOS: SigmaOS-keyring"
+description="Credential/keyring component for SigmaOS (security & identity domain)"
 [[bin]]
 name="sigmaos-keyring"
 path="src/main.rs"
