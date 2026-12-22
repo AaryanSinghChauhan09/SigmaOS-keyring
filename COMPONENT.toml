@@ -4,6 +4,10 @@ description = "Credential/keyring component for SigmaOS (security & identity dom
 tier=1
 language="rust"
 
+[contract]
+provides = ["sigmaos-keyring"]
+depends_on = []
+
 [maturity]
 status = "Scaffold"
 test_evidence = "cargo test"

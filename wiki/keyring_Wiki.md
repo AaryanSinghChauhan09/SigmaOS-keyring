@@ -6,7 +6,7 @@ Credential/keyring component for SigmaOS (security & identity domain)
 
 SigmaOS-keyring is a SigmaOS component. **Language:** rust · **Tier:** 1
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-keyring`
 
 **Depends on:** (none)
 
