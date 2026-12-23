@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-keyring
-- **Description:** Credential/keyring component for SigmaOS (security & identity domain)
-- **Implementation:** Rust — 1 source file(s), ~56 LOC + 1 shell script(s), ~78 LOC
-- **Language:** rust · **Maturity:** Scaffold
+- **Description:** Credential store CLI for SigmaOS over the freedesktop Secret Service — store/get/list/delete with secret-tool-style attributes
+- **Implementation:** Rust — 1 source file(s), ~264 LOC + 1 shell script(s), ~78 LOC
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: regenerate README from component state (2026-12-23)
-- **Working tree:** clean
+- **Last commit:** docs(readme): regenerate README — accurate test detection, manifest sync (2026-12-23)
+- **Working tree:** 6 uncommitted change(s)
 
 ## Connection status
 
@@ -25,9 +25,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
-- **Test evidence:** cargo test
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- **Declared maturity:** `Implemented`
+- **Next milestone:** unlock/lock collection control, attribute search beyond service/account, secret-tool(1) drop-in compatibility
+- **Test evidence:** 5 AAA unit tests; clippy/fmt clean; live roundtrip verified against gnome-keyring (store/get/list/delete)
+- Declared next milestone: unlock/lock collection control, attribute search beyond service/account, secret-tool(1) drop-in compatibility
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development

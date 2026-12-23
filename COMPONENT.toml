@@ -1,6 +1,6 @@
 [component]
 name="SigmaOS-keyring"
-description = "Credential/keyring component for SigmaOS (security & identity domain)"
+description = "Credential store CLI for SigmaOS over the freedesktop Secret Service — store/get/list/delete with secret-tool-style attributes"
 tier=1
 language="rust"
 
@@ -9,5 +9,6 @@ provides = ["sigmaos-keyring"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "cargo test"
+status = "Implemented"
+test_evidence = "5 AAA unit tests; clippy/fmt clean; live roundtrip verified against gnome-keyring (store/get/list/delete)"
+next_milestone = "unlock/lock collection control, attribute search beyond service/account, secret-tool(1) drop-in compatibility"

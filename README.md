@@ -1,26 +1,47 @@
 # SigmaOS-keyring
 
-- **Description:** Credential/keyring component for SigmaOS (security & identity domain)
-- **Language:** rust · **Maturity:** Scaffold
-- **Implementation:** Rust crate — 1 source file(s), ~56 non-empty LOC
+- **Description:** Credential store CLI for SigmaOS over the freedesktop Secret Service — store/get/list/delete with secret-tool-style attributes
+- **Language:** rust · **Maturity:** Implemented
+- **Implementation:** Rust crate — 1 source file(s), ~264 non-empty LOC
 - **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-keyring`
 
+## CLI
+
+```
+sigmaos-keyring — SigmaOS credential store (freedesktop Secret Service)
+
+USAGE:
+    sigmaos-keyring store <service> <account> [secret|-]   Store a secret ('-' = stdin)
+    sigmaos-keyring get <service> <account>                Print the stored secret
+    sigmaos-keyring list [service]                         List stored items
+    sigmaos-keyring delete <service> <account>             Delete a stored secret
+    sigmaos-keyring --help | --version
+
+ATTRIBUTES: items are keyed by service= and account= (secret-tool style).
+Requires a Secret Service provider (gnome-keyring, KWallet, keepassxc).
+```
+
+## Next milestone
+
+unlock/lock collection control, attribute search beyond service/account, secret-tool(1) drop-in compatibility
+
 ## Test evidence
 
-cargo test
+5 AAA unit tests; clippy/fmt clean; live roundtrip verified against gnome-keyring (store/get/list/delete)
 
 ## Quick start
 
 ```sh
 cargo build --release
-cargo run --release --
+cargo run --release -- --help
 # or install: cargo install --path .
 ```
 
 ## What's next
 
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- Declared next milestone: unlock/lock collection control, attribute search beyond service/account, secret-tool(1) drop-in compatibility
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
