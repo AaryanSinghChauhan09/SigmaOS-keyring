@@ -4,7 +4,7 @@ version="0.2.0"
 edition="2021"
 license="GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-keyring"
-description="Credential store CLI for SigmaOS over the freedesktop Secret Service (store/get/list/delete)"
+description="Credential store CLI for SigmaOS over the freedesktop Secret Service — store/get/list/delete with secret-tool-style attributes"
 [[bin]]
 name="sigmaos-keyring"
 path="src/main.rs"
