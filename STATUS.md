@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Credential/keyring component for SigmaOS (security & identity domain)
+- **Description:** Credential store CLI for SigmaOS over the freedesktop Secret Service — store/get/list/delete with secret-tool-style attributes
 - **Category / Domain:** `system` (Security, Sandboxing & Identity)
 - **Primary Language:** `Rust` · **Source Files:** 1 (55 non-empty LOC) · **Dedicated Test Files:** 0
 - **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Yes

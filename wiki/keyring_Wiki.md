@@ -1,6 +1,6 @@
 # SigmaOS-keyring Component Wiki
 
-Credential/keyring component for SigmaOS (security & identity domain)
+Credential store CLI for SigmaOS over the freedesktop Secret Service — store/get/list/delete with secret-tool-style attributes
 
 ## Overview
 
