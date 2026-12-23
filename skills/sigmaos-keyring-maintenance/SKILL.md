@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-keyring` code, tests, manifests, or d
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 1 |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-keyring" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
