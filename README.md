@@ -3,7 +3,7 @@
 - **Description:** Credential/keyring component for SigmaOS (security & identity domain)
 - **Language:** rust · **Maturity:** Scaffold
 - **Implementation:** Rust crate — 1 source file(s), ~56 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-keyring`
 
 ## Test evidence
